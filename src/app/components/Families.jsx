@@ -31,7 +31,7 @@ export default function Families() {
           <br />
           Divya - Paras Agrawal
           <br />
-          Shrasthi - Rishabh Agrawal
+          Shrashti - Rishabh Agrawal
         </p>
 
         <h2 className="mt-4 text-center text-[24px] leading-tight text-[#8c1034] font-cormorant-upright font-bold  md:text-4xl lg:text-[60px]">
